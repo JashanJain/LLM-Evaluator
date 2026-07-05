@@ -37,6 +37,8 @@ model" section below.
 ## 2. Install
 
 ```bash
+python -m venv venv
+venv/Scripts/activate
 pip install -r requirements.txt
 ```
 
