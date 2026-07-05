@@ -1,0 +1,9 @@
+id,question,context,expected_answer
+1,What is the capital of France?,"France is a country in Western Europe. Its capital and largest city is Paris, known for the Eiffel Tower.",Paris
+2,Who wrote the novel '1984'?,"1984 is a dystopian novel published in 1949 by the English author George Orwell.",George Orwell
+3,What is the boiling point of water at sea level in Celsius?,"Water boils at 100 degrees Celsius (212 degrees Fahrenheit) at standard sea-level atmospheric pressure.",100 degrees Celsius
+4,What year did the first iPhone launch?,"Apple unveiled the first iPhone on January 9 2007 and it went on sale later that year.",2007
+5,What is the chemical symbol for gold?,"Gold is a chemical element with the symbol Au, from the Latin word aurum.",Au
+6,Who painted the Mona Lisa?,"The Mona Lisa is a half-length portrait painting by the Italian Renaissance artist Leonardo da Vinci.",Leonardo da Vinci
+7,What is the largest planet in our solar system?,"Jupiter is the fifth planet from the Sun and the largest in the Solar System, more than twice as massive as all other planets combined.",Jupiter
+8,What does CPU stand for?,"A CPU, or central processing unit, is the primary component of a computer that processes instructions.",Central Processing Unit
